@@ -1,0 +1,19 @@
+# Secrets and local environment settings
+.env
+.env.*
+!.env.example
+
+# Python-generated files and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# Local test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
